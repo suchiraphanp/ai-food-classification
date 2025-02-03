@@ -1,4 +1,4 @@
-# AI System - Food
+# AI System - Food Image Classification for Nutritional Estimation
 
 
 
