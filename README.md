@@ -1,5 +1,5 @@
 # AI System - Food
-
+# Thanks to Isabelle and Pat for creating the GIT.
 
 
 ## Getting started
