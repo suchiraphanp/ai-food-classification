@@ -20,7 +20,7 @@ Colab | 100 - EarlyStopping 25 |  64 | No | Adam | 1.2128 | 0.6273 | Better | Mo
 Colab | 45 - EarlyStopping 13 |  64 | No | Adam | 1.4844 | 0.5107 | Better | Same model & Data Augmentation |
 Colab | 45 - EarlyStopping 6 |  64 | No | Adam | **1.1662** | **0.6393** | Better | Same model & ReduceLROnPlateau |
 Colab | 45 - EarlyStopping 6 |  128 | No | Adam | 2.8044 | 0.1340 | Bad | Same model & ReduceLROnPlateau |
-Colab | 45 - EarlyStopping 25 |  64 | No | Adam | 1.2225 | 0.6353 | Better | Same model & ReduceLROnPlateau |
+Colab | 45 - EarlyStopping 25 |  64 | No | Adam | **1.2225** | **0.6353** | Better | Same model & ReduceLROnPlateau |
 Colab | 100 - EarlyStopping 24 |  64 | No | RMSprop | **1.1955** | **0.6313** | Better | Same model & ReduceLROnPlateau |
 Colab | 100 |  64 | No | RMSprop | **1.3335** | **0.6527** | Better | Same model & ReduceLROnPlateau |
 
