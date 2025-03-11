@@ -1,6 +1,29 @@
 # AI System - Food
 # Thanks to Isabelle and Pat for creating the GIT.
 
+# Bad Results for the first decision tree  on the first 10 food classes. (DECISION_TREE_(TEST_1)_SCIKIT_LEARN)
+# Features were extracted using histogram to bin RGB colors 
+
+# >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+# PERFORMANCE DETAILS :
+
+# Inference time: 0.01 seconds
+# Train accuracy: 0.5015, Train loss: 1.3818
+# Validation accuracy: 0.2280, Validation loss: 9.9641
+# Runtime Performnace Summary
+# Runtime Performance Summary:
+# Total Images: 7500
+# Training Time (s): 0.3058788776397705
+# Inference Time (s): 0.009125947952270508
+# Images per Second (Training): 19615.60747933082
+# Images per Second (Inference): 164366.48640175562
+
+# >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+# I will add more feature extraction methods or try new ones entirely for the next commit
+
+
 
 ## Getting started
 
