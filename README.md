@@ -1,7 +1,7 @@
 # AI System - Food Project
 # Thanks to Isabelle and Pat for creating the GIT.
 
-# FEATURE EXTRACTIONS
+# FEATURE EXTRACTIONS COLOR BASED FEATURES 
 
 # Color histogram (METHOD 1)
 # RESULTS:
@@ -28,7 +28,7 @@
 
 # I will try more feature extraction methods or try new ones entirely for the next commit
 
-
+# FEATURE EXTRACTIONS SHAPE BASED FEATURES 
 # HISTOGRAM OF ORIENTED GRADIENTS (HOG) (METHOD 2)
 # Resulted to less validation accuracy than the Color Histogram  Feature Extraction method
 
