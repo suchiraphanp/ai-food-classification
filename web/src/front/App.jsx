@@ -22,7 +22,7 @@ function App() {
     useEffect(() => {
         const fetchModels = async () => {
             try {
-                const response = await axios.get("http://127.0.0.1:5174/models");
+                const response = await axios.get("/models");
                 if (response.data && response.data.models) {
                     setAvailableModels(response.data.models);
 
@@ -104,7 +104,7 @@ function App() {
 
         try {
             console.log(`Sending the request to the API with the model ${selectedModel}...`);
-            const response = await axios.post(`http://127.0.0.1:5174/predict?model_name=${selectedModel}`, formData, {
+            const response = await axios.post(`/predict?model_name=${selectedModel}`, formData, {
                 headers: {"Content-Type": "multipart/form-data"},
             });
 

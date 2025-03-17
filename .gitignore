@@ -1,0 +1,8 @@
+.ipynb_checkpoint/
+food-101/
+*.sh
+venv/
+node_modules/
+debug_images/
+api_debug.log
+yarn.lock

@@ -25,11 +25,18 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 # Install dependencies from requirements.txt
 pip install -r requirements.txt
 
+# for mac
+pip uninstall tensorflow
+pip install tensorflow==2.16.2
+
+# for windows
+pip install tensorflow==2.19
+
 # Start the backend server
 python main.py
 ```
 
-Open your browser and go to http://127.0.0.1:5174/
+Open your browser and go to <http://127.0.0.1:5174/>
 
 ### Frontend Installation
 
@@ -44,29 +51,28 @@ npm install
 npm run dev
 ```
 
-Open your browser and go to http://localhost:5173
-
+Open your browser and go to <http://localhost:5173>
 
 ## Project Structure
 
 ```bash
 food101-classifier/
 ├── src/
-│   ├── assets/                 
-│   ├── back/                  
-│   │   ├── models/             
-│   │   ├── main.py             
-│   │   ├── nutrition.json      
-│   │   └── requirements.txt    
+│   ├── assets/
+│   ├── back/
+│   │   ├── models/
+│   │   ├── main.py
+│   │   ├── nutrition.json
+│   │   └── requirements.txt
 │   │
-│   ├── front/                 
-│   │   ├── App.jsx             
-│   │   ├── index.jsx           
-│   │   └── styles.css          
+│   ├── front/
+│   │   ├── App.jsx
+│   │   ├── index.jsx
+│   │   └── styles.css
 │
-├── index.html                  
-├── vite.config.js              
-└── package.json                
-         
+├── index.html
+├── vite.config.js
+└── package.json
+
 
 ```
