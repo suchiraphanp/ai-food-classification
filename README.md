@@ -30,8 +30,10 @@
 
 
 # HISTOGRAM OF ORIENTED GRADIENTS (HOG) (METHOD 2)
+# Resulted to less validation accuracy than the Color Histogram  Feature Extraction method
 
 # HISTOGRAM OF ORIENTED GRADIENTS (HOG) AND Color histogram (METHOD 3)
+# Highest Validation accuracy so far with PCA component set to 15
 
 
 
