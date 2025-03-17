@@ -1,12 +1,17 @@
-# AI System - Food
+# AI System - Food Project
 # Thanks to Isabelle and Pat for creating the GIT.
 
+# FEATURE EXTRACTIONS
+
+# Color histogram (METHOD 1)
+# RESULTS:
 # Bad Results for the first decision tree  on the first 10 food classes. (DECISION_TREE_(TEST_1)_SCIKIT_LEARN)
-# Features were extracted using histogram to bin RGB colors 
+# Features were extracted using histogram to bin RGB colors but this method does not capture image textures and shapes.
+# Method does not encode were the color was present 
 
 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-# PERFORMANCE DETAILS :
 
+# PERFORMANCE DETAILS :
 # Inference time: 0.01 seconds
 # Train accuracy: 0.5015, Train loss: 1.3818
 # Validation accuracy: 0.2280, Validation loss: 9.9641
@@ -21,7 +26,13 @@
 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 
-# I will add more feature extraction methods or try new ones entirely for the next commit
+# I will try more feature extraction methods or try new ones entirely for the next commit
+
+
+# HISTOGRAM OF ORIENTED GRADIENTS (HOG) (METHOD 2)
+
+# HISTOGRAM OF ORIENTED GRADIENTS (HOG) AND Color histogram (METHOD 3)
+
 
 
 
