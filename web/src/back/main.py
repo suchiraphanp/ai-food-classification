@@ -55,7 +55,7 @@ MODEL_CONFIGS = {
         "preprocessing": "standard",
     },
     "InceptionV3": {
-        "file": "food101_Inception_model_finetuning_wholeds_.h5",
+        "file": "v3_food101_Inception_model_finetuning_wholeds_.h5",
         "input_size": (299, 299),
         "preprocessing": "standard",
     }

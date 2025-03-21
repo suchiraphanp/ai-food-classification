@@ -42,7 +42,7 @@ Open your browser and go to <http://127.0.0.1:5174/>
 
 ```bash
 # Navigate to the frontend directory
-cd frontend
+cd front
 
 # Install dependencies using package.json
 npm install
