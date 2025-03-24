@@ -26,4 +26,4 @@ This project demonstrates how **machine learning** and **nutritional databases**
 
 ---
 **Example Web Interface:**  
-![Food Classification Web Interface](ui_image.JPG)
+![Food Classification Web Interface](ui_image.jpg)
