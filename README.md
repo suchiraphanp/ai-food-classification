@@ -23,5 +23,5 @@ This project implements an **AI-driven food classification** system that identif
 - **Model Comparison** with traditional classifiers (Random Forest, Decision Trees)  
 
 ---
-**Example Web Interface:**  
-![Food Classification Web Interface](ui_image.jpg)
+**Web Interface:**  
+![Food Classification Web Interface](webui.gif)
