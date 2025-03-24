@@ -22,8 +22,6 @@ This project implements an **AI-driven food classification** system that identif
 - **User-friendly Web Interface** for easy image uploads and predictions  
 - **Model Comparison** with traditional classifiers (Random Forest, Decision Trees)  
 
-This project demonstrates how **machine learning** and **nutritional databases** can be integrated for automated food recognition and health applications.   
-
 ---
 **Example Web Interface:**  
 ![Food Classification Web Interface](ui_image.jpg)
